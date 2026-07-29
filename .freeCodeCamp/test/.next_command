@@ -607,3 +607,5 @@ __vsc_original_prompt_command=${PROMPT_COMMAND:-}
 ./student_info.sh
 psql --username=freecodecamp --dbname=students
 ./student_info.sh
+pg_dump --username=freecodecamp --dbname=students > students.sql
+./student_info.sh
