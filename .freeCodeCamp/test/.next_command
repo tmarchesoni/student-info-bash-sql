@@ -609,3 +609,7 @@ psql --username=freecodecamp --dbname=students
 ./student_info.sh
 pg_dump --username=freecodecamp --dbname=students > students.sql
 ./student_info.sh
+sudo chown camper students.sql
+pg_dump --username=freecodecamp --dbname=students > students.sql
+git init
+git add .
